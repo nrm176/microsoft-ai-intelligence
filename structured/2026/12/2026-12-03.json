@@ -1,0 +1,62 @@
+{
+  "id": "microsoft-ai-2026-12-03",
+  "date": "2026-12-03",
+  "coverage_window": "2026-12-02〜2026-12-03 朝 JST（直近の提供予定も含む）",
+  "products": [
+    "Copilot Studio / Microsoft 365 Resources for Agents",
+    "Power BI / Fabric IQ"
+  ],
+  "topics": [
+    "エージェントID",
+    "ライセンス",
+    "テナント管理"
+  ],
+  "source_count": 2,
+  "language": "ja",
+  "generated_at": "2026-12-03T08:00:56+09:00",
+  "developments": [
+    {
+      "product": "Copilot Studio / Microsoft 365 Resources for Agents",
+      "event": "エージェント専用リソースの提供予定日到来",
+      "event_type": "public_preview_milestone",
+      "summary": "公式サービス記述では12月1日からCopilot StudioおよびSales Development Agent、Service AgentがFrontier Public Preview対象。専用アカウント、メールボックス、予定表、OneDriveを備え、Copilot Creditsで従量課金される。実環境での展開完了は未確認。",
+      "enterprise_implication": "分析：個人アカウントへの依存を減らし、継続的な業務処理の主体を明確化できる。",
+      "use_cases": [
+        "協力会社からの書類受領と担当者への確認依頼"
+      ],
+      "technical_implications": [
+        "提案：専用IDの権限、保存期間、監査、承認、費用上限を検証する。"
+      ],
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/Office365/ServiceDescriptions/office-365-platform-service-description/microsoft-365-resources-for-agents",
+          "title": "Microsoft 365 Resources for Agents"
+        }
+      ],
+      "confidence": "高（公式予定）、展開完了は未確認",
+      "language": "ja"
+    },
+    {
+      "product": "Power BI / Fabric IQ",
+      "event": "12月8日のテナント既定設定変更への事前対応",
+      "event_type": "upcoming_admin_change",
+      "summary": "公式文書では12月8日に新Microsoft Copilotの既定設定がオン、旧standalone Power BI Copilotがオフに変更予定。旧機能とApp Copilotは2027年1月15日廃止予定。レポート内Copilotは対象外。新統合の埋め込み利用にはF SKU容量は必須ではないが、コンテンツへの権限とライセンスは必要。",
+      "enterprise_implication": "分析：従来のFabric data agentの容量要件と新しい埋め込みCopilotの要件を区別する必要がある。",
+      "use_cases": [
+        "営業BIの自然言語照会をProワークスペースで検証"
+      ],
+      "technical_implications": [
+        "提案：テナント設定、対象セキュリティグループ、RLS、更新時刻を確認する。"
+      ],
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/fabric/iq/connectors/copilot-power-bi-fabric",
+          "title": "Microsoft Copilot in Power BI and Fabric (preview)"
+        }
+      ],
+      "confidence": "高（公式予定）",
+      "language": "ja"
+    }
+  ],
+  "limitations": "12月2日付のDecision-1.1とAgent Optimizerの記事は本文取得不能のため詳細を収録せず。単体Copilot販売の報道は公式の開始条件を確認できず保留。12月2日の保存済みbriefは取得できなかったため会話内の既報と比較した。"
+}
