@@ -1,0 +1,134 @@
+{
+  "id": "microsoft-ai-2026-12-07",
+  "date": "2026-12-07",
+  "coverage_window": "2026-12-04〜2026-12-07 朝 JST（前回未収録の12月3日記事を含む）",
+  "products": [
+    "Microsoft Teams Phone / Copilot Studio / Microsoft Foundry",
+    "Microsoft Teams / Facilitator",
+    "Microsoft Foundry / Azure Speech / Teams",
+    "Copilot Studio / Agent 365 / Work IQ"
+  ],
+  "topics": [
+    "音声エージェント",
+    "会議支援",
+    "エージェント統制"
+  ],
+  "source_count": 3,
+  "language": "ja",
+  "generated_at": "2026-12-07T08:50:22+09:00",
+  "developments": [
+    {
+      "product": "Microsoft Teams Phone / Copilot Studio / Microsoft Foundry",
+      "event": "独自音声エージェントの電話連携",
+      "event_type": "GA（四半期総括で確認）",
+      "summary": "Teams Phoneのサービス回線からCopilot StudioまたはFoundryで構築した音声エージェントに接続できる。Teams Phone Agentからの転送にも対応。",
+      "enterprise_implication": "電話受付を既存の業務APIと統合できる可能性がある。",
+      "use_cases": [
+        "協力会社からの問い合わせ受付、担当部署への転送"
+      ],
+      "technical_implications": [
+        "本人確認、最小権限、有人転送、監査ログ、電話・AI利用費用を検証する。"
+      ],
+      "sources": [
+        {
+          "title": "What's New in Microsoft Teams | October - December 2026",
+          "url": "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--october---december-2026/4572650",
+          "date": "2026-12-04"
+        }
+      ],
+      "confidence": "高（公式総括、個別のGA開始日は未確認）",
+      "language": "ja",
+      "provenance": {
+        "summary": "一次情報に基づく事実",
+        "enterprise_implication": "分析",
+        "use_cases": "提案",
+        "technical_implications": "提案"
+      }
+    },
+    {
+      "product": "Microsoft Teams / Facilitator",
+      "event": "議事録と対面会議支援の拡張",
+      "event_type": "GA（四半期総括で確認）",
+      "summary": "文字起こしを保存せずにAI会議要約を作成する選択肢と、Teams mobileのFacilitatorによる話者帰属付き対面会議記録が紹介された。",
+      "enterprise_implication": "録音・文字起こしの保管方針に応じて会議支援を選択できる。",
+      "use_cases": [
+        "現場打合せの要点・担当者別アクション抽出"
+      ],
+      "technical_implications": [
+        "保存されるデータ、同意、保持期間、日本語話者識別、ライセンスを確認。文字起こし非保存は処理自体がないことを意味しない。"
+      ],
+      "sources": [
+        {
+          "title": "What's New in Microsoft Teams | October - December 2026",
+          "url": "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--october---december-2026/4572650",
+          "date": "2026-12-04"
+        }
+      ],
+      "confidence": "高（公式総括、個別のGA開始日は未確認）",
+      "language": "ja",
+      "provenance": {
+        "summary": "一次情報に基づく事実",
+        "enterprise_implication": "分析",
+        "use_cases": "提案",
+        "technical_implications": "提案"
+      }
+    },
+    {
+      "product": "Microsoft Foundry / Azure Speech / Teams",
+      "event": "会議参加型AIの実装デモ",
+      "event_type": "技術事例",
+      "summary": "独自IDで会議に参加し、アバターと音声で資料説明や根拠付き質疑応答を行う試作が公開された。",
+      "enterprise_implication": "定型説明を会議内で自動化できる可能性があるが、製品GAや顧客導入成果ではない。",
+      "use_cases": [
+        "新人研修、社内IT利用説明"
+      ],
+      "technical_implications": [
+        "会議参加権限、案件別メモリ分離、AIであることの明示、人間への引き継ぎを設計。実装APIや費用は未確認。"
+      ],
+      "sources": [
+        {
+          "title": "Bringing AI Agents with Lifelike Avatars and Natural Voices into Microsoft Teams Meetings",
+          "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/bringing-ai-agents-with-lifelike-avatars-and-natural-voices-into-microsoft-teams/4578035",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "高（デモの存在）、実運用性能は未検証",
+      "language": "ja",
+      "provenance": {
+        "summary": "一次情報に基づく事実",
+        "enterprise_implication": "分析",
+        "use_cases": "提案",
+        "technical_implications": "提案"
+      }
+    },
+    {
+      "product": "Copilot Studio / Agent 365 / Work IQ",
+      "event": "エージェント展開・統制の導入ガイド",
+      "event_type": "導入指針",
+      "summary": "Microsoftのパートナー向け記事が、計画・実装・定着・運用を含む展開手順、Agent BuilderとCopilot Studioの使い分け、Agent 365による統制を整理した。",
+      "enterprise_implication": "個別PoCから全社展開へ移る際に共通の審査・運用基準を設ける参考になる。",
+      "use_cases": [
+        "部門別エージェントの登録・審査・利用状況管理"
+      ],
+      "technical_implications": [
+        "Entra ID、Purview、評価、管理者承認、利用量・業務効果の測定を共通化する。"
+      ],
+      "sources": [
+        {
+          "title": "Land Your Offer - Anatomy of Revenue Generating Partner Offer - Part 5 - Agents",
+          "url": "https://techcommunity.microsoft.com/blog/partnernews/land-your-offer---anatomy-of-revenue-generating-partner-offer---part-5---agents/4577941",
+          "date": "2026-12-04"
+        }
+      ],
+      "confidence": "高（公式導入指針、新機能発表ではない）",
+      "language": "ja",
+      "provenance": {
+        "summary": "一次情報に基づく事実",
+        "enterprise_implication": "分析",
+        "use_cases": "提案",
+        "technical_implications": "提案"
+      }
+    }
+  ],
+  "limitations": "12月4日保存済みbriefと比較。Teams記事は四半期総括のため個別機能の新規公開日を断定しない。Work IQ・Foundry IQの独立した新規GA、単体Copilot販売条件、SDK/APIの破壊的変更は取得範囲で確認できず。"
+}
